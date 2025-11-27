@@ -2,8 +2,8 @@ package routes
 
 import (
 	"github.com/gin-gonic/gin"
-	"github.com/sakib-atreus/gopher-shelf/controllers"
 	"github.com/sakib-atreus/gopher-shelf/config"
+	"github.com/sakib-atreus/gopher-shelf/controllers"
 )
 
 func PublicRoutes(r *gin.Engine) {
